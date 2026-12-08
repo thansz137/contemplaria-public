@@ -2,7 +2,7 @@
 layout: reader
 title: The Axle
 permalink: /essays/the-axle/read/
-description: "A Buddhist exploration of sankhara-dukkha, papanca as loka creation, and a foundation for ethics toward all beings."
+description: "A Buddhist exploration of dukkha as a common bridge across all beings, grounding a precautionary ethic."
 ---
 
 

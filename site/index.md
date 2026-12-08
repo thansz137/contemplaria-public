@@ -27,8 +27,8 @@ title: Home
   <p>An essay by T.H. Ansz.</p>
 
   <p>
-    A Buddhist exploration of sankhara-dukkha, papanca as loka creation,
-    and a foundation for ethics toward all beings.
+  A Buddhist look at how self and world create dukkha, and how that shared 
+  friction points to a precautionary ethic toward all beings.
   </p>
 
   <nav class="essay-links" aria-label="Read The Axle">
