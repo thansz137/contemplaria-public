@@ -874,3 +874,150 @@ body.ending-page {
 .review-section h2 {
   margin-top: 0;
 }
+
+/* Essay reading links */
+.essay-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+.essay-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid #355f5c;
+  border-radius: 3px;
+  color: #355f5c;
+  text-decoration: none;
+  line-height: 1.35;
+}
+
+.essay-links a:hover {
+  background: var(--bg-alt);
+}
+
+.essay-links a.essay-link-primary {
+  background: #355f5c;
+  color: #fff;
+}
+
+.essay-links a.essay-link-primary:hover {
+  background: #294b48;
+}
+
+.essay-links a:focus-visible {
+  outline: 2px solid #355f5c;
+  outline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+  .essay-links {
+    flex-direction: column;
+  }
+}
+
+.essay-card {
+  background: #f3efe7;
+  border: 1px solid #e2dbcf;
+  border-left: 3px solid #355f5c;
+  border-radius: 4px;
+  padding: 2rem;
+  margin: 2rem 0;
+}
+
+.essay-card h2 {
+  margin: 0 0 0.25rem;
+  font-size: 2.2rem;
+}
+
+.essay-card h2 a {
+  color: #355f5c;
+  text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .essay-card {
+    padding: 1.25rem;
+  }
+}
+
+/* Essays navigation dropdown */
+.essay-nav-menu {
+  position: relative;
+}
+
+.essay-nav-menu > summary {
+  list-style: none;
+  cursor: pointer;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 0.92rem;
+  line-height: inherit;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--text-light);
+}
+
+.essay-nav-menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.essay-nav-menu > summary:hover,
+.essay-nav-menu > summary.active,
+.essay-nav-menu[open] > summary {
+  color: var(--text);
+}
+
+.essay-nav-menu > summary:focus-visible {
+  outline: 2px solid #355f5c;
+  outline-offset: 4px;
+}
+
+.essay-nav-panel {
+  position: absolute;
+  top: calc(100% + 0.75rem);
+  left: -0.75rem;
+  min-width: 10rem;
+  padding: 0.4rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 6%);
+}
+
+.site-nav .essay-nav-panel a {
+  display: block;
+  padding: 0.6rem 0.75rem;
+  white-space: nowrap;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.essay-nav-panel a:hover {
+  background: var(--bg-alt);
+}
+
+@media (max-width: 768px) {
+  .essay-nav-menu {
+    width: 100%;
+    text-align: center;
+  }
+
+  .essay-nav-menu > summary {
+    padding: 0.25rem 0;
+    font-size: 1rem;
+  }
+
+  .essay-nav-panel {
+    position: static;
+    min-width: 0;
+    margin-top: 0.5rem;
+    border: none;
+    border-top: 1px solid var(--border);
+    border-radius: 0;
+    box-shadow: none;
+  }
+}

@@ -4,19 +4,20 @@ title: Essays
 permalink: /essays/
 ---
 
-<ul class="post-list">
-{% for post in site.posts %}
-  <li>
-    <div class="post-list-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></div>
-    <div class="post-list-meta">{{ post.date | date: "%B %-d, %Y" }}</div>
-    {% if post.excerpt %}<div class="post-list-excerpt">{{ post.excerpt | strip_html | truncatewords: 40 }}</div>{% endif %}
-  </li>
-{% endfor %}
-</ul>
+<section class="essay-card">
+  <h2>
+    <a href="{{ '/essays/the-axle/' | relative_url }}">The Axle</a>
+  </h2>
 
-{% if site.posts.size == 0 %}
-**The Axle**
+  <p>An essay by T.H. Ansz.</p>
 
-*A Buddhist exploration of sankhara-dukkha, papanca as loka creation,
-and a foundation for ethics toward all beings. Coming soon.*
-{% endif %}
+  <p>
+    A Buddhist exploration of sankhara-dukkha, papanca as loka creation,
+    and a foundation for ethics toward all beings.
+  </p>
+
+  <nav class="essay-links" aria-label="Read The Axle">
+    <a class="essay-link-primary" href="{{ '/essays/the-axle/read/' | relative_url }}">Read online</a>
+    <a href="{{ '/assets/downloads/the-axle.pdf' | relative_url }}" download>Download PDF</a>
+  </nav>
+</section>
